@@ -40,7 +40,7 @@
   },
   "homepage": "https://github.com/anttiviljami/npm-keep-me-logged-in#readme",
   "dependencies": {
-    "@inquirer/prompts": "^5.0.0",
+    "@inquirer/prompts": "^10.0.3",
     "chalk": "^5.3.0",
     "ini": "^4.1.0",
     "js-yaml": "^4.1.0",
